@@ -7,7 +7,7 @@ Generate speech, manage voice references and retrieve existing audio tasks throu
 
 ## Current version and install source
 
-This source version is **0.1.2**. Check [GitHub Releases](https://github.com/AceDataCloud/FishAudioComfyUI/releases) for its versioned ZIP. The Registry section below retains the last verified **Active 0.1.0 on 2026-10-19**; that older ZIP does not contain this release's updated guide, examples or fixes. To use this version, install its GitHub Release ZIP, or select the exact **0.1.2** Registry release once it becomes Active. Do not substitute the initial nightly selection for a verified stable release.
+This source version is **0.1.3** and bundles the Fish Audio product icon. Check [GitHub Releases](https://github.com/AceDataCloud/FishAudioComfyUI/releases) for its author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.2** is Active; an author ZIP is not a Registry approval.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/fish-audio/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
@@ -88,4 +88,4 @@ python -m unittest discover -s tests -v
 python -m py_compile __init__.py client.py api_contracts.py nodes.py
 ```
 
-`pyproject.toml` declares short Registry ID `fish-audio`, publisher `acedatacloud`, and a 400×400 proportional resize of the [canonical Ace logo](https://cdn.acedata.cloud/assets/logo.png).
+`pyproject.toml` declares short Registry ID `fish-audio`, publisher `acedatacloud`, and the [Fish Audio product icon](assets/logo-400.png).
