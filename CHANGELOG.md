@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-02
+
+- Bundle the Fish Audio product icon already used by the Registry card.
+- Distinguish the author ZIP from the existing Registry version.
+
 ## 0.1.1 — 2026-10-19
 
 - Service-first discovery and exact Ace Registry/source identity.
