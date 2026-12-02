@@ -40,6 +40,7 @@ jobs:
               assert not any(name.startswith(('.git/', '.github/', 'tests/')) or '/__pycache__/' in name or name.startswith('.env') for name in members)
               for file in [*Path('.').glob('*.py'), *Path('examples').glob('*.json'), *Path('docs/images').glob('*.png')]:
                   assert archive.read(file.as_posix()) == file.read_bytes(), file
+              assert archive.read('assets/logo-400.png') == Path('assets/logo-400.png').read_bytes()
               packaged = tomllib.loads(archive.read('pyproject.toml').decode())
               assert packaged == metadata
           digest = hashlib.sha256(Path('node.zip').read_bytes()).hexdigest()
