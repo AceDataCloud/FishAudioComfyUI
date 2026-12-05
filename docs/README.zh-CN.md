@@ -7,7 +7,7 @@
 
 ## 当前版本与安装来源
 
-本源码版本为 **0.1.4**，包含 Fish Audio 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/FishAudioComfyUI/releases) 核对对应作者 ZIP。截至 2026-12-02，独立 Registry 默认 **0.1.2** 为 Active；作者发行与 Registry 审核分别记录。
+本源码版本为 **0.1.5**，包含 Fish Audio 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/FishAudioComfyUI/releases) 核对对应作者 ZIP。截至 2026-12-06，Registry 默认 **0.1.4** 为 Flagged，**0.1.2** 为 Active；作者发行与 Registry 审核分别记录。
 
 从 GitHub ZIP 安装：停止 ComfyUI，先备份已有同名节点目录，把 ZIP 内文件解压到 `ComfyUI/custom_nodes/fish-audio/`（不要多嵌套一层目录），在该目录运行 `python -m pip install -r requirements.txt`，然后重启并刷新。API Token 仍只配在实际启动进程环境中。GitHub ZIP 安装与 Registry/Manager 正式稳定版安装是不同路径。
 
